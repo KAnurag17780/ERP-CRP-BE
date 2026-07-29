@@ -3,6 +3,7 @@
 A production-grade, full-stack **Mini ERP + CRM** web application built to demonstrate enterprise-level engineering skills — featuring **atomic transactional inventory management**, a **decoupled React/Express architecture**, and a premium **Airbnb-inspired design system**.
 
 > 🔗 **Frontend Repository:** [github.com/KAnurag17780/ERP-CRP-FE](https://github.com/KAnurag17780/ERP-CRP-FE)
+> **Postman API Collections:** [https://www.postman.com/maintenance-participant-69565776-8122724/workspace/crm/collection/47604710-aeaa1fbf-d133-4910-8eb5-fe9f644e96f1?action=share&creator=47604710)
 
 ---
 
